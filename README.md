@@ -22,6 +22,8 @@
 本人本科毕业多年，仓库年久失修，没想到还有这么多同学陆续关注和star，感谢支持！这里很多内容如今回看多已过时，不知还能否提供帮助，我看到网上也有很多优质全面的资料，比如[摸鱼ing@知乎](https://zhuanlan.zhihu.com/p/615923570)的帖子，供大家参考。**本仓库也欢迎大家pr！**  
 另外，[我们实验室](https://www.ruc-aim3.com/)近期也在招生，欢迎大家关注！
 
+> 💡 不方便先下载仓库或需要直接发给老师/同学查看时，可[在线对照简历、推荐信与套磁模板](https://socialistic.ai/zh/skill/king-of-pigeon-faa7d2?utm_source=github&utm_medium=readme&utm_campaign=20261208-gov-doc-application-prep&utm_content=hyperlink)（免安装打开即读，仅按仓库现有文本与自查项对照，不含自动生成或自动排版；部分内容已过时，请勿当作现行保研规范）。
+
 
 <div>
   <h3 align="center">
